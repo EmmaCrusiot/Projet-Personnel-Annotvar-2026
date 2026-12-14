@@ -1,4 +1,4 @@
-# Données pour annotvar.sh et annotvar.py 
+# Données 
 
 Les données correspondent à des fichiers téléchargés depuis ClinVar et contiennent des variants pour un gène.
 
@@ -22,7 +22,7 @@ Ensuite, dans ClinVar (<https://www.ncbi.nlm.nih.gov/clinvar/>), il faut indique
 
 
 ![Image 1: Exemple de recherche dans ClinVar avec le gène MYH7.](example_clinvar.png)  
-  
+Image 1: Exemple de recherche dans ClinVar avec le gène MYH7.
   
 Enfin, il faut cocher "At least one star" dans les filtres pour ne garder que les variants ayant au moins une étoile. Cela permet de garder que les variants avec au moins une soumission de classification faite par un laboratoire.
 
@@ -38,6 +38,6 @@ Pour le pipeline Python, le nom des fichiers n'a pas d'importance.
 
 Pour le mode de transmission, il est trouvable dans la fiche du gène dans la base OMIM. 
 
-Pour le nombre de variants par classe et par gène, si le tirage aléatoire stratifié est souhaité, il faut vérifier le nombre de variants par classe et ainsi choisir en fonction du pourcentage de chaque classe.
+Pour le nombre de variants par classe et par gène, si le tirage aléatoire stratifié est souhaité, il faut vérifier le nombre de variants par classe et ainsi choisir en fonction du pourcentage souhaité de chaque classe.
 
 Les variants avec la classe "Pathogenic/Likely pathogenic" sont comptés comme des variants de la classe "Pathogène". C'est la même chose pour les variants de classe "Benign/Likely benign".
