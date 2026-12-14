@@ -1,0 +1,4 @@
+Gene	Mode_transmission	Nombre_variants	Nombre_pathogene	Nombre_probablement_pathogene	Nombre_VUS	Nombre_probablement_benin	Nombre_benin
+MYH7	AD	100	6	6	68	10	10
+YARS1	AD	100	4	1	75	10	10
+SCN5A	AR	100	9	4	67	6	14

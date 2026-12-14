@@ -1,0 +1,6 @@
+HGVS	Gene	Debut	Chromosome	Sens	Consequence	Allele_variant	Impact	Frequence	Score_PHRED
+NM_000257.4(MYH7):c.3030T>G	MYH7	23423616	14	-1	synonymous_variant	G	LOW	0.000006156	5.812
+NM_000257.4(MYH7):c.5314G>A	MYH7	23415240	14	-1	missense_variant	A	MODERATE	NA	32
+NM_000257.4(MYH7):c.3789G>T	MYH7	23419547	14	-1	synonymous_variant	T	LOW	NA	0.055
+NM_000257.4(MYH7):c.1426C>T	MYH7	23428652	14	-1	missense_variant	T	MODERATE	NA	28.4
+NM_000257.4(MYH7):c.2594A>G	MYH7	23424854	14	-1	missense_variant	G	MODERATE	NA	25.9

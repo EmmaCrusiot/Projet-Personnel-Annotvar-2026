@@ -1,0 +1,5 @@
+HGVS	Gene	Debut	Chromosome	Sens	Consequence	Allele_variant	Impact	Frequence	Score_PHRED
+NM_003680.4(YARS1):c.907-7T>G	YARS1	32782546	1	-1	splice_region_variant	G	LOW	6.841E-7	13.06
+NM_003680.4(YARS1):c.1407G>A	YARS1	32779451	1	-1	synonymous_variant	A	LOW	NA	8.168
+NM_003680.4(YARS1):c.880G>A	YARS1	32786388	1	-1	missense_variant	A	MODERATE	0.000004104	23.6
+NM_003680.4(YARS1):c.1043-14C>T	YARS1	32781159	1	-1	splice_polypyrimidine_tract_variant	T	LOW	0.000008244	14.80
